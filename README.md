@@ -1,2 +1,1 @@
-サイトを閲覧するためにはpasswordを入力してください。
-パスワードはhttps://sites.google.com/view/azlalalala20002に載っています。
+音楽を聴くだけ
